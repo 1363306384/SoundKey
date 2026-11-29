@@ -2,12 +2,12 @@
 
 **English** · [简体中文](installation.zh-CN.md) · [Back to home](../README.md)
 
-Download installers from the [1.0.2 release](https://github.com/1363306384/SoundKey/releases/tag/v1.0.2). The release includes a SHA-256 checksum file so you can verify your download.
+Download installers from the [latest release](https://github.com/1363306384/SoundKey/releases/latest). The release includes a SHA-256 checksum file so you can verify your download.
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Mac | `SoundKey-1.0.2-Mac-arm64.dmg` | Apple Silicon, macOS 13 or later |
-| Windows | `SoundKey-1.0.2-windows-x64-Setup.exe` | Windows 10 or 11, x64 |
+| Mac | `SoundKey-1.0.7-Mac-arm64.dmg` | Apple Silicon, macOS 13 or later |
+| Windows | `SoundKey-1.0.7-windows-x64-Setup.exe` | Windows 10 or 11, x64 |
 
 ## Mac
 
@@ -34,21 +34,21 @@ Music can be imported and played with the mouse before global shortcuts are set 
 
 A system switch being on does not always mean that the current process has picked up the grant. If SoundKey still reports that Input Monitoring is not active, quit SoundKey completely, reopen the Applications copy, and check again. Avoid running an older copy from a download folder or another disk image.
 
-The first-authorization **Quit & Reopen** flow on another Mac running macOS 15.2 has not yet been verified. See the [release notes](releases/1.0.2.md) for this update's scope.
+The first-authorization **Quit & Reopen** flow on another Mac running macOS 15.2 has not yet been verified. See the [1.0.2 release notes](releases/1.0.2.md) for the original verification details.
 
 ## Windows
 
 1. Quit SoundKey if it is running.
-2. Run **SoundKey-1.0.2-windows-x64-Setup.exe**.
+2. Run **SoundKey-1.0.7-windows-x64-Setup.exe**.
 3. Follow the installer, then launch SoundKey from the desktop or Start menu shortcut.
 
 Setup and uninstall use English, including their buttons, prompts and shortcut names. The installed application still supports English and Chinese in Settings. The installer includes the required .NET runtime and import tools and installs for the current user. An upgrade replaces known shortcuts from older Chinese-language installers with the English **SoundKey** and **Uninstall SoundKey** entries; it preserves music, groups, bindings and settings.
 
-The executable and installer are **not Authenticode-signed**, so Windows may show an unknown-publisher or SmartScreen notice. Check the download source and checksum before deciding whether to proceed. Automated regression coverage includes this update's playback, import and conversion flows; native Windows installation and interface checks of this candidate remain unverified. Those automated checks do not exercise WPF rendering or the operating system's global keyboard hook. See the [release verification scope](releases/1.0.2.md#verification-scope).
+The executable and installer are **not Authenticode-signed**, so Windows may show an unknown-publisher or SmartScreen notice. Check the download source and checksum before deciding whether to proceed. SoundKey 1.0.7 passed automated import tests. Installation and online import on a Windows PC remain unverified.
 
 ### Can the Windows app be signed?
 
-Yes. Windows distribution uses an Authenticode code-signing identity from a trusted certificate authority, or an eligible, identity-validated **Microsoft Artifact Signing** account. Artifact Signing requires a paid Azure subscription and has country/region and individual/organization eligibility rules. An Apple development certificate cannot sign Windows software. SoundKey 1.0.2 does not yet have a Windows distribution-signing identity. See [Microsoft's signing prerequisites](https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart) and [subscription requirements](https://learn.microsoft.com/en-us/azure/artifact-signing/faq).
+Yes. Windows distribution uses an Authenticode code-signing identity from a trusted certificate authority, or an eligible, identity-validated **Microsoft Artifact Signing** account. Artifact Signing requires a paid Azure subscription and has country/region and individual/organization eligibility rules. An Apple development certificate cannot sign Windows software. SoundKey does not yet have a Windows distribution-signing identity. See [Microsoft's signing prerequisites](https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart) and [subscription requirements](https://learn.microsoft.com/en-us/azure/artifact-signing/faq).
 
 A trusted signature identifies the validated publisher and protects file integrity. It does **not** guarantee that a new release avoids SmartScreen: even EV-signed files may need to build reputation. Self-signing does not make the app publicly trusted. See [Microsoft's SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
 

@@ -1,15 +1,15 @@
-SoundKey 1.0.0 — macOS third-party tool sources
+SoundKey — macOS third-party tool sources
 
 These upstream command-line tools are invoked as separate processes.
 Bundled tools: yt-dlp (standalone onedir), FFmpeg, and Deno.
-No standalone FFprobe executable is included in SoundKey 1.0.0.
+No standalone FFprobe executable is included in SoundKey.
 The macOS package narrows universal binaries to arm64 and adds code signatures.
 Upstream archive hashes identify the download, not the final signed installer.
 
-yt-dlp 2026.10.26
-Project: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26
-Archive: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp_macos.zip
-Archive SHA256: 20d98fa608998eff87d1d35a6e9fb65e4b874639a6cc89addc19da3becde3ef1
+yt-dlp 2026.11.23
+Project: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23
+Archive: https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp_macos.zip
+Archive SHA256: 43fc87fc581f64b48c366ce20b9cacb9c2949cc1ac4b9eca56fe25ac52dbb63b
 
 Deno 2.9.8
 Project: https://github.com/denoland/deno/releases/tag/v2.9.8

@@ -4,9 +4,9 @@
 
 SoundKey's installers include third-party command-line tools and their runtime dependencies for online import and audio conversion. These components retain their own licenses and notices. This repository provides application documentation and release downloads; it does not publish SoundKey application source code.
 
-| Component | Version bundled in 1.0.0 | Project and notices |
+| Component | Version bundled in 1.0.7 | Project and notices |
 | --- | --- | --- |
-| yt-dlp | 2026.10.26 | [Project](https://github.com/yt-dlp/yt-dlp) · Unlicense, with additional terms for bundled dependencies |
+| yt-dlp | 2026.11.23 | [Project](https://github.com/yt-dlp/yt-dlp) · Unlicense, with additional terms for bundled dependencies |
 | Deno | 2.9.8 | [Project](https://github.com/denoland/deno) · MIT |
 | FFmpeg | 9.0.2 | [Project](https://ffmpeg.org/) · The bundled builds declare GPLv3 |
 
