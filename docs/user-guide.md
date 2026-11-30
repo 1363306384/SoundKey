@@ -37,7 +37,7 @@ Shortcut capture, text editing and open dialogs can temporarily suspend music-ke
 
 Open **Library → Shortcut Overview** to review the selected group's track bindings and the global Pause / Resume shortcut. Edit or clear a binding, or choose **Locate** to return to the main list.
 
-The overview's group picker only changes what you browse. Editing another group's shortcuts keeps the active group and playback. Locate switches the main library group and follows the existing group-switch playback behavior.
+Use the overview's group picker to browse and edit shortcuts. **Locate** selects the track in the main library while the current music keeps playing.
 
 The full keyboard stays fixed above a fixed table header. Only the binding list scrolls.
 
@@ -47,7 +47,9 @@ Occupancy reflects SoundKey assignments only. It does not detect or guarantee av
 
 ## Organize groups
 
-Use the group selector to choose the music available to your shortcuts. **Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Group order is not editable. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
+When you switch groups, the current track keeps playing. A paused track keeps its position. **Repeat List** continues through the original group. To play music from the new group, double-click a track or press its shortcut.
+
+**Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Group order is not editable. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
 
 Drag a track's handle to reorder it. Open its **…** menu to edit its title/range, move it to another group, or move it to **Recently Deleted**. A move that would duplicate an existing shortcut in the destination is refused until the conflict is resolved.
 

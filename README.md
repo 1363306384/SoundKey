@@ -26,12 +26,12 @@ SoundKey keeps music, transitions, and short sound cues in a focused desktop lib
 
 *macOS interface with fictional sample tracks. Demo audio is not included in the download. Windows follows the same content layout and workflow, with native Windows text and window controls.*
 
-## Download 1.0.7
+## Download 1.0.8
 
 | Platform | Requirements | Installer |
 | --- | --- | --- |
-| macOS | Apple Silicon · macOS 13 or later | [Download .dmg](https://github.com/1363306384/SoundKey/releases/download/v1.0.7/SoundKey-1.0.7-Mac-arm64.dmg) |
-| Windows | Windows 10 or later · x64 | [Download Setup.exe](https://github.com/1363306384/SoundKey/releases/download/v1.0.7/SoundKey-1.0.7-windows-x64-Setup.exe) |
+| macOS | Apple Silicon · macOS 13 or later | [Download .dmg](https://github.com/1363306384/SoundKey/releases/download/v1.0.8/SoundKey-1.0.8-Mac-arm64.dmg) |
+| Windows | Windows 10 or later · x64 | [Download Setup.exe](https://github.com/1363306384/SoundKey/releases/download/v1.0.8/SoundKey-1.0.8-windows-x64-Setup.exe) |
 
 **Current signing status:** the Mac app has a development signature and is **not notarized**; the Windows installer is **unsigned**. Manual system approval may be required. See the [installation guide](docs/installation.md) before installing on another computer.
 
@@ -39,7 +39,7 @@ On Mac, open the disk image, run the included **Install SoundKey.command**, type
 
 On Windows, quit any running copy of SoundKey and run **Setup.exe**. Setup and uninstall are in English; the app itself supports English and Chinese.
 
-[Release notes](https://github.com/1363306384/SoundKey/releases/tag/v1.0.7) · [SHA-256 checksums](https://github.com/1363306384/SoundKey/releases/download/v1.0.7/SHA256SUMS.txt)
+[Release notes](https://github.com/1363306384/SoundKey/releases/tag/v1.0.8) · [SHA-256 checksums](https://github.com/1363306384/SoundKey/releases/download/v1.0.8/SHA256SUMS.txt)
 
 ## A small set of useful controls
 
@@ -77,7 +77,7 @@ The app starts in English. Open **Settings → Language → 中文** to switch i
 
 Start with the [user guide](docs/user-guide.md) and [installation troubleshooting](docs/installation.md). If you still need help, [open an issue](https://github.com/1363306384/SoundKey/issues/new/choose) with your OS version, chip/architecture, SoundKey version, and steps to reproduce. English and Chinese reports are welcome. Remove personal information from screenshots and logs before posting.
 
-SoundKey 1.0.7 imports the selected track when you paste a YouTube video link from a mix or playlist. If YouTube asks for human verification, you can retry later or import a local audio file.
+SoundKey 1.0.8 keeps your music playing when you switch groups. Repeat List continues through the original group, and the new group’s shortcuts are ready to use.
 
 ## About this repository
 

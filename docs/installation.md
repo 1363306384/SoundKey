@@ -6,8 +6,8 @@ Download installers from the [latest release](https://github.com/1363306384/Soun
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Mac | `SoundKey-1.0.7-Mac-arm64.dmg` | Apple Silicon, macOS 13 or later |
-| Windows | `SoundKey-1.0.7-windows-x64-Setup.exe` | Windows 10 or 11, x64 |
+| Mac | `SoundKey-1.0.8-Mac-arm64.dmg` | Apple Silicon, macOS 13 or later |
+| Windows | `SoundKey-1.0.8-windows-x64-Setup.exe` | Windows 10 or 11, x64 |
 
 ## Mac
 
@@ -39,12 +39,12 @@ The first-authorization **Quit & Reopen** flow on another Mac running macOS 15.2
 ## Windows
 
 1. Quit SoundKey if it is running.
-2. Run **SoundKey-1.0.7-windows-x64-Setup.exe**.
+2. Run **SoundKey-1.0.8-windows-x64-Setup.exe**.
 3. Follow the installer, then launch SoundKey from the desktop or Start menu shortcut.
 
 Setup and uninstall use English, including their buttons, prompts and shortcut names. The installed application still supports English and Chinese in Settings. The installer includes the required .NET runtime and import tools and installs for the current user. An upgrade replaces known shortcuts from older Chinese-language installers with the English **SoundKey** and **Uninstall SoundKey** entries; it preserves music, groups, bindings and settings.
 
-The executable and installer are **not Authenticode-signed**, so Windows may show an unknown-publisher or SmartScreen notice. Check the download source and checksum before deciding whether to proceed. SoundKey 1.0.7 passed automated import tests. Installation and online import on a Windows PC remain unverified.
+The executable and installer are **not Authenticode-signed**, so Windows may show an unknown-publisher or SmartScreen notice. Check the download source and checksum before deciding whether to proceed. SoundKey 1.0.8 passed automated playback tests. Installation and audio output on a Windows PC remain unverified.
 
 ### Can the Windows app be signed?
 

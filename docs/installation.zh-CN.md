@@ -6,8 +6,8 @@
 
 | 平台 | 安装包 | 系统要求 |
 | --- | --- | --- |
-| Mac | `SoundKey-1.0.7-Mac-arm64.dmg` | Apple Silicon，macOS 13 或更高版本 |
-| Windows | `SoundKey-1.0.7-windows-x64-Setup.exe` | Windows 10 或 11，x64 |
+| Mac | `SoundKey-1.0.8-Mac-arm64.dmg` | Apple Silicon，macOS 13 或更高版本 |
+| Windows | `SoundKey-1.0.8-windows-x64-Setup.exe` | Windows 10 或 11，x64 |
 
 ## Mac
 
@@ -39,12 +39,12 @@
 ## Windows
 
 1. 如果 SoundKey 正在运行，先退出。
-2. 运行 **SoundKey-1.0.7-windows-x64-Setup.exe**。
+2. 运行 **SoundKey-1.0.8-windows-x64-Setup.exe**。
 3. 按安装器提示完成安装，再从桌面或开始菜单快捷方式打开 SoundKey。
 
 安装与卸载向导的按钮、提示和快捷方式名称统一使用英文。安装后的应用仍可在设置中切换英文和中文。安装包内置所需 .NET 运行时和导入工具，按当前用户安装。升级时会把已知旧版中文快捷方式替换为英文 **SoundKey** 与 **Uninstall SoundKey** 入口，保留音乐、分组、绑定和设置。
 
-应用和安装器仍未使用 Authenticode 发行签名，Windows 可能显示未知发布者或 SmartScreen 提示。请先核对下载来源与校验值，再决定是否继续。1.0.7 已通过导入功能的自动测试，仍待 Windows 实机验证安装和在线导入。
+应用和安装器仍未使用 Authenticode 发行签名，Windows 可能显示未知发布者或 SmartScreen 提示。请先核对下载来源与校验值，再决定是否继续。1.0.8 已通过播放功能的自动测试，安装和音频输出仍待 Windows 实机验证。
 
 ### Windows 可以签名吗？
 
