@@ -49,7 +49,7 @@ Occupancy reflects SoundKey assignments only. It does not detect or guarantee av
 
 When you switch groups, the current track keeps playing. A paused track keeps its position. **Repeat List** continues through the original group. To play music from the new group, double-click a track or press its shortcut.
 
-**Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Group order is not editable. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
+**Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Drag the handle beside a group up or down to reorder it. The order is saved automatically without changing the active group or playback. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
 
 Drag a track's handle to reorder it. Open its **…** menu to edit its title/range, move it to another group, or move it to **Recently Deleted**. A move that would duplicate an existing shortcut in the destination is refused until the conflict is resolved.
 
