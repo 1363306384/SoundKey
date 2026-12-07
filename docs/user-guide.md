@@ -49,7 +49,7 @@ Occupancy reflects SoundKey assignments only. It does not detect or guarantee av
 
 When you switch groups, the current track keeps playing. A paused track keeps its position. **Repeat List** continues through the original group. To play music from the new group, double-click a track or press its shortcut.
 
-**Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Drag the handle beside a group up or down to reorder it. The order is saved automatically without changing the active group or playback. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
+**Manage Groups** opens the group overview, where you can create, rename, switch between groups and remove empty groups. Rename a group directly in the overview with Save or Cancel. Drag a group by its handle, folder icon or name. Release it when the destination group is highlighted. The order is saved automatically without changing the active group or playback. Different groups can reuse the same music shortcut; duplicate assignments within one group are rejected.
 
 Drag a track's handle to reorder it. Open its **…** menu to edit its title/range, move it to another group, or move it to **Recently Deleted**. A move that would duplicate an existing shortcut in the destination is refused until the conflict is resolved.
 
@@ -87,7 +87,7 @@ Moving a track to Recently Deleted asks for confirmation; **Undo** in the notice
 
 ## Language and local data
 
-Open **Settings → Language** to switch between **English** and **中文** immediately. English is the default for a new installation. Language choice is saved for later use.
+Open **Settings → Language** to switch between **English** and **中文** immediately. English is the default for a new installation. Language choice is saved for later use. Release notes in **Settings → Updates** follow this selection, including notes that have already loaded.
 
 SoundKey stores its library and imported music locally. To move to another computer, use the backup/export flow rather than copying the application alone. Uninstalling the app does not automatically erase its separately stored library.
 
